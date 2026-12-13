@@ -44,3 +44,4 @@ cmake-build-release/
 
 *.pro.user*
 *.qmake.stash
+.cantrip/
